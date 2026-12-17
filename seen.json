@@ -2208,11 +2208,13 @@
   "greenhouse:stripe:8469387": "2026-12-10T01:46:30.430780+00:00",
   "greenhouse:stripe:8469389": "2026-12-10T01:46:30.430780+00:00",
   "greenhouse:stripe:8469541": "2026-12-12T01:20:17.684006+00:00",
+  "greenhouse:stripe:8470912": "2026-12-17T02:10:03.775107+00:00",
   "greenhouse:stripe:8474306": "2026-12-12T01:20:17.684006+00:00",
   "greenhouse:stripe:8475690": "2026-12-12T01:20:17.684006+00:00",
   "greenhouse:stripe:8476316": "2026-12-16T13:55:26.872653+00:00",
   "greenhouse:stripe:8476324": "2026-12-16T02:55:21.028822+00:00",
   "greenhouse:stripe:8477185": "2026-12-12T01:20:17.684006+00:00",
+  "greenhouse:stripe:8477558": "2026-12-17T02:10:03.775107+00:00",
   "greenhouse:stripe:8477562": "2026-12-16T02:55:21.028822+00:00",
   "greenhouse:stripe:8477964": "2026-12-15T07:01:17.681118+00:00",
   "greenhouse:stripe:8477968": "2026-12-16T22:00:27.112171+00:00",
@@ -3231,6 +3233,7 @@
   "workday:capitalone:/job/McLean-VA/Director--HR-Business-Partner---Risk_R1000798": "2026-11-24T13:13:29.687992+00:00",
   "workday:capitalone:/job/McLean-VA/Director--HR-Business-Partner---Tech_R249445-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Information-Security-Office-Consultant_R1003857-1": "2026-12-16T13:55:26.872653+00:00",
+  "workday:capitalone:/job/McLean-VA/Director--Internal-Communications---Technology_R1007860-1": "2026-12-17T02:10:03.775107+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Internal-Global-Enterprise-Communications_R1006123-2": "2026-11-19T18:12:16.438401+00:00",
   "workday:capitalone:/job/McLean-VA/Director--International-Strategy---Enablement---Global-Payment-Network-Risk---Advisory_R1003747-1": "2026-10-28T20:14:02.758006+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Machine-Learning_R1006350-1": "2026-11-24T02:56:17.106376+00:00",
@@ -3777,6 +3780,7 @@
   "workday:capitalone:/job/McLean-VA/Principal-Associate---Campaign-Project-Management_R1007502": "2026-12-16T02:55:21.028822+00:00",
   "workday:capitalone:/job/McLean-VA/Principal-Associate---Capital-One-Concierge--Delivery-Lead---Velocity-Black_R1006256-1": "2026-11-20T22:44:47.436208+00:00",
   "workday:capitalone:/job/McLean-VA/Principal-Associate---Market-Research---Intelligence_R1003914-1": "2026-10-19T23:09:11.457634+00:00",
+  "workday:capitalone:/job/McLean-VA/Principal-Associate---Marketing---Brand-Strategy_R1007654-2": "2026-12-17T02:10:03.775107+00:00",
   "workday:capitalone:/job/McLean-VA/Principal-Associate---Product-Onboarding-Program_R249951-1": "2026-10-24T00:00:42.917163+00:00",
   "workday:capitalone:/job/McLean-VA/Principal-Associate---Project-Manager--Card-Product-Controllers--Hybrid-_R1006749-1": "2026-12-05T09:00:08.527096+00:00",
   "workday:capitalone:/job/McLean-VA/Principal-Associate---Quantitative-Analyst_R231624": "2026-10-22T02:58:05.674672+00:00",
@@ -4306,6 +4310,7 @@
   "workday:capitalone:/job/McLean-VA/Senior-Product-Manager---Conversational-AI-Servicing-Quality-Assurance_R246772-1": "2026-10-19T23:09:11.457634+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Product-Manager--AI-Enablement---Analytics--Capital-One-Shopping--Remote-Eligible-_R1003310-1": "2026-12-13T21:22:00.690288+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Quantitative-Analyst---Global-Finance_R1001900": "2026-11-23T05:20:12.200843+00:00",
+  "workday:capitalone:/job/McLean-VA/Senior-Recruiting-Manager--Capital-One-Technology_R1007768-1": "2026-12-17T02:10:03.775107+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Risk-Associate--Global-Payments-Network_R1004494-1": "2026-10-27T18:58:20.781501+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Risk-Associate--Global-Payments-Network_R1004496-1": "2026-10-27T18:58:20.781501+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Risk-Manager---AI-in-Credit--Fraud--and-Marketing_R1007270-1": "2026-12-11T07:59:32.395894+00:00",
@@ -5197,6 +5202,7 @@
   "workday:capitalone:/job/Richmond-VA/Concierge-Gen-Ops-Specialist--Principal-Coordinator---Velocity-Black--Remote-_R1004960-1": "2026-10-30T23:13:45.009931+00:00",
   "workday:capitalone:/job/Richmond-VA/Data-Analysis-Manager---Global-Payment-Network---Product-Governance_R1006468-1": "2026-12-01T02:51:21.825799+00:00",
   "workday:capitalone:/job/Richmond-VA/Data-Engineer-4---ERM-Transformation_R1003771-1": "2026-12-15T07:01:17.681118+00:00",
+  "workday:capitalone:/job/Richmond-VA/Data-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1003010-1": "2026-12-17T02:10:03.775107+00:00",
   "workday:capitalone:/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1001230-1": "2026-11-19T09:04:08.144500+00:00",
   "workday:capitalone:/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1001801-1": "2026-11-24T13:13:29.687992+00:00",
   "workday:capitalone:/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1004141-1": "2026-10-20T17:17:44.939879+00:00",
@@ -5859,5 +5865,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-16T22:00:28.786949+00:00"
+ "updated": "2026-12-17T02:10:03.776752+00:00"
 }
