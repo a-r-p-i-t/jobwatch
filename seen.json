@@ -2,8 +2,6 @@
  "seen": {
   "amazon:10579610": "2026-10-19T06:45:43.899708+00:00",
   "amazon:10580361": "2026-10-23T14:29:11.335999+00:00",
-  "amazon:10582077": "2026-10-18T04:54:35.447481+00:00",
-  "amazon:10582081": "2026-10-18T04:54:35.447481+00:00",
   "amazon:10582181": "2026-10-18T13:22:39.118996+00:00",
   "amazon:10582204": "2026-10-19T01:30:59.389827+00:00",
   "amazon:10582261": "2026-10-19T06:45:43.899708+00:00",
@@ -1024,6 +1022,8 @@
   "amazon:10630961": "2026-12-16T22:00:27.112171+00:00",
   "amazon:10631112": "2026-12-16T22:00:27.112171+00:00",
   "amazon:10631399": "2026-12-16T22:00:27.112171+00:00",
+  "amazon:10631636": "2026-12-17T08:22:36.725169+00:00",
+  "amazon:10631664": "2026-12-17T08:22:36.725169+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4694487005": "2026-11-09T21:08:25.992892+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4709725005": "2026-10-22T02:58:05.674672+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4715389005": "2026-11-26T07:06:16.274801+00:00",
@@ -1064,6 +1064,7 @@
   "greenhouse:razorpaysoftwareprivatelimited:4749803005": "2026-11-02T18:52:18.119874+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4750360005": "2026-11-25T15:53:53.103828+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4750978005": "2026-11-05T09:01:16.230625+00:00",
+  "greenhouse:razorpaysoftwareprivatelimited:4751749005": "2026-12-17T08:22:36.725169+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4751768005": "2026-11-10T11:39:33.656271+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4752990005": "2026-11-13T10:04:06.079923+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4753012005": "2026-12-12T01:20:17.684006+00:00",
@@ -2192,6 +2193,7 @@
   "greenhouse:stripe:8458010": "2026-12-10T16:00:24.209523+00:00",
   "greenhouse:stripe:8458015": "2026-12-09T00:19:24.036117+00:00",
   "greenhouse:stripe:8461052": "2026-12-09T00:19:24.036117+00:00",
+  "greenhouse:stripe:8462863": "2026-12-17T08:22:36.725169+00:00",
   "greenhouse:stripe:8464591": "2026-12-09T00:19:24.036117+00:00",
   "greenhouse:stripe:8464634": "2026-12-09T00:19:24.036117+00:00",
   "greenhouse:stripe:8465119": "2026-12-15T07:01:17.681118+00:00",
@@ -3765,6 +3767,7 @@
   "workday:capitalone:/job/McLean-VA/Mobile-Engineer-4--Android-_R1005494-1": "2026-11-10T18:49:56.807349+00:00",
   "workday:capitalone:/job/McLean-VA/Mobile-Engineer-4--iOS-_R1003371-1": "2026-10-30T01:45:35.532231+00:00",
   "workday:capitalone:/job/McLean-VA/Mobile-Engineer-4_R1003756-1": "2026-12-16T02:55:21.028822+00:00",
+  "workday:capitalone:/job/McLean-VA/Mobile-Engineer-4_R1007799-1": "2026-12-17T08:22:36.725169+00:00",
   "workday:capitalone:/job/McLean-VA/Mobile-Engineer-5_R1005190-1": "2026-11-04T21:55:55.879137+00:00",
   "workday:capitalone:/job/McLean-VA/Network-Engineer-4---CORE-Technology--Connectivity--F5-CTS--Automation-_R1007310-1": "2026-12-10T01:46:30.430780+00:00",
   "workday:capitalone:/job/McLean-VA/Network-Engineer-4--Manager--IC0--CaCe-_R1005608-2": "2026-11-10T23:46:41.216463+00:00",
@@ -5865,5 +5868,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-17T02:10:03.776752+00:00"
+ "updated": "2026-12-17T08:22:38.856672+00:00"
 }
