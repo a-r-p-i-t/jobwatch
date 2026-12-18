@@ -2,7 +2,6 @@
  "seen": {
   "amazon:10579610": "2026-10-19T06:45:43.899708+00:00",
   "amazon:10580361": "2026-10-23T14:29:11.335999+00:00",
-  "amazon:10582204": "2026-10-19T01:30:59.389827+00:00",
   "amazon:10582261": "2026-10-19T06:45:43.899708+00:00",
   "amazon:10582262": "2026-10-19T06:45:43.899708+00:00",
   "amazon:10582263": "2026-10-19T06:45:43.899708+00:00",
@@ -1044,6 +1043,8 @@
   "amazon:10632566": "2026-12-17T23:08:19.100319+00:00",
   "amazon:10632626": "2026-12-17T23:08:19.100319+00:00",
   "amazon:10632644": "2026-12-17T23:08:19.100319+00:00",
+  "amazon:10632685": "2026-12-18T02:12:49.947106+00:00",
+  "amazon:10632686": "2026-12-18T02:12:49.947106+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4694487005": "2026-11-09T21:08:25.992892+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4709725005": "2026-10-22T02:58:05.674672+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4715389005": "2026-11-26T07:06:16.274801+00:00",
@@ -4497,6 +4498,7 @@
   "workday:capitalone:/job/McLean-VA/Sr-Manager--Product-Management---Finance_R1007242-1": "2026-12-16T02:55:21.028822+00:00",
   "workday:capitalone:/job/McLean-VA/Sr-Manager--Product-Management---HR-Products---Data_R1003921": "2026-10-29T17:35:19.783800+00:00",
   "workday:capitalone:/job/McLean-VA/Sr-Manager--Product-Management---Staff-Operations_R246928-1": "2026-10-22T02:58:05.674672+00:00",
+  "workday:capitalone:/job/McLean-VA/Sr-Manager--Product-Management--Integration-Lead_R1000106": "2026-12-18T02:12:49.947106+00:00",
   "workday:capitalone:/job/McLean-VA/Sr-Manager--Product-Manager--AI-Enablement--GPN_R1002871-2": "2026-12-09T11:42:12.987123+00:00",
   "workday:capitalone:/job/McLean-VA/Sr-Manager--Product-Manager--Global-Payment-Network_R1004696-2": "2026-10-30T19:39:58.823792+00:00",
   "workday:capitalone:/job/McLean-VA/Sr-Manager--Sr-Counsel---IP-Counsel---Patent-Portfolio-Manager--Hybrid-_R248964-1": "2026-10-22T02:58:05.674672+00:00",
@@ -5149,6 +5151,7 @@
   "workday:capitalone:/job/Plano-TX/Principal-Associate--Data-Scientist--Financial-Services_R999444-1": "2026-10-28T08:06:19.921896+00:00",
   "workday:capitalone:/job/Plano-TX/Principal-Associate--Dealer-Brand-Manager--Auto-_R1002034-1": "2026-11-24T13:13:29.687992+00:00",
   "workday:capitalone:/job/Plano-TX/Principal-Associate--Design-Operations_R246862-2": "2026-11-07T02:08:33.924245+00:00",
+  "workday:capitalone:/job/Plano-TX/Principal-Associate--Front-End-Design-Systems_R1007663-1": "2026-12-18T02:12:49.947106+00:00",
   "workday:capitalone:/job/Plano-TX/Principal-Associate--Learning-Program-Manager_R1002647-1": "2026-12-13T21:22:00.690288+00:00",
   "workday:capitalone:/job/Plano-TX/Principal-Associate--Process-Manager--Refinance-Command-Center_R247774-2": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/Plano-TX/Principal-Associate--Product-Designer_R1002332": "2026-11-28T10:16:16.266828+00:00",
@@ -5540,6 +5543,7 @@
   "workday:capitalone:/job/Richmond-VA/Senior-Manager-Data-Analytics---People-Strategy---Analytics_R239025-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/Richmond-VA/Senior-Manager-Enterprise-SaaS-Sales---Capital-One-Software--Remote-_R1004654-1": "2026-10-29T21:59:52.067895+00:00",
   "workday:capitalone:/job/Richmond-VA/Senior-Operations-Production-Coordinator----Onsite-_R1004312-1": "2026-10-24T00:00:42.917163+00:00",
+  "workday:capitalone:/job/Richmond-VA/Senior-Principal-Relationship-Manager--Remote-Eligible-_R1007922-1": "2026-12-18T02:12:49.947106+00:00",
   "workday:capitalone:/job/Richmond-VA/Senior-Process-Manager--Process-Transformation_R1004411-1": "2026-10-26T19:36:56.635567+00:00",
   "workday:capitalone:/job/Richmond-VA/Senior-Project-Manager--Event-Marketing---Capital-One-Ad-Solutions--Remote-_R1006681-1": "2026-12-05T09:00:08.527096+00:00",
   "workday:capitalone:/job/Richmond-VA/Senior-Project-Manager--Global-Enterprise-Affairs-Command-Center_R999868-2": "2026-11-08T23:25:21.333547+00:00",
@@ -5930,5 +5934,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-17T23:08:20.679039+00:00"
+ "updated": "2026-12-18T02:12:49.949691+00:00"
 }
