@@ -2,8 +2,6 @@
  "seen": {
   "amazon:10580361": "2026-10-23T14:29:11.335999+00:00",
   "amazon:10583585": "2026-10-30T14:33:59.828497+00:00",
-  "amazon:10584847": "2026-10-21T06:39:32.320047+00:00",
-  "amazon:10584870": "2026-10-21T06:39:32.320047+00:00",
   "amazon:10584954": "2026-10-21T12:24:37.283085+00:00",
   "amazon:10584955": "2026-10-21T12:24:37.283085+00:00",
   "amazon:10584982": "2026-10-22T08:22:30.348170+00:00",
@@ -1827,7 +1825,6 @@
   "greenhouse:stripe:8299649": "2026-10-23T14:29:11.335999+00:00",
   "greenhouse:stripe:8299651": "2026-10-22T13:59:22.497386+00:00",
   "greenhouse:stripe:8301256": "2026-11-13T17:40:21.662888+00:00",
-  "greenhouse:stripe:8301264": "2026-10-21T06:39:32.320047+00:00",
   "greenhouse:stripe:8301379": "2026-12-20T02:20:43.507955+00:00",
   "greenhouse:stripe:8301646": "2026-10-21T17:31:00.261523+00:00",
   "greenhouse:stripe:8301936": "2026-11-03T21:51:14.802115+00:00",
@@ -1837,6 +1834,8 @@
   "greenhouse:stripe:8303870": "2026-11-04T21:55:55.879137+00:00",
   "greenhouse:stripe:8304725": "2026-10-21T20:51:15.955519+00:00",
   "greenhouse:stripe:8304788": "2026-10-28T20:14:02.758006+00:00",
+  "greenhouse:stripe:8304836": "2026-12-20T08:27:14.411388+00:00",
+  "greenhouse:stripe:8304841": "2026-12-20T08:27:14.411388+00:00",
   "greenhouse:stripe:8304858": "2026-11-03T21:51:14.802115+00:00",
   "greenhouse:stripe:8306158": "2026-10-21T17:31:00.261523+00:00",
   "greenhouse:stripe:8306475": "2026-11-04T21:55:55.879137+00:00",
@@ -2661,7 +2660,6 @@
   "workday:adobe:/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582": "2026-12-16T13:55:26.872653+00:00",
   "workday:adobe:/job/Singapore/ACS-Account-Executive_R173890": "2026-12-16T13:55:26.872653+00:00",
   "workday:adobe:/job/Singapore/Delivery-Manager--Professional-Services-Consulting_R170391": "2026-10-22T02:58:05.674672+00:00",
-  "workday:adobe:/job/Singapore/Enterprise-Architect_R173020": "2026-10-21T06:39:32.320047+00:00",
   "workday:adobe:/job/Singapore/Enterprise-Architect_R173233": "2026-10-30T07:45:20.044479+00:00",
   "workday:adobe:/job/Singapore/Multi-Solution-Architect_R173234": "2026-10-30T07:45:20.044479+00:00",
   "workday:adobe:/job/Singapore/Senior-Director--Solution-Consulting--Asia-_R174064": "2026-12-16T13:55:26.872653+00:00",
@@ -3278,7 +3276,6 @@
   "workday:capitalone:/job/McLean-VA/Director--Staff-Engineer_R1006455-1": "2026-11-24T23:03:50.652346+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Tech-Risk---Analysis_R1005541-1": "2026-11-12T16:20:02.659466+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Tech-Risk---Analysis_R1007740-1": "2026-12-17T19:47:03.428844+00:00",
-  "workday:capitalone:/job/McLean-VA/Director--Technical-Program-Management---Global-Payment-Network_R1004197-1": "2026-10-21T06:39:32.320047+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Technical-Program-Management---Risk-Tech_R247881-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Technical-Program-Management--Connectivity-and-Cloud-Infrastructure-_R1006121-1": "2026-11-19T01:24:45.723547+00:00",
   "workday:capitalone:/job/McLean-VA/Director--Technical-Program-Management_R1002717-1": "2026-12-05T09:00:08.527096+00:00",
@@ -5872,5 +5869,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-20T02:20:43.509881+00:00"
+ "updated": "2026-12-20T08:27:14.413482+00:00"
 }
