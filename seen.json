@@ -2,8 +2,6 @@
  "seen": {
   "amazon:10580361": "2026-10-23T14:29:11.335999+00:00",
   "amazon:10583585": "2026-10-30T14:33:59.828497+00:00",
-  "amazon:10584954": "2026-10-21T12:24:37.283085+00:00",
-  "amazon:10584955": "2026-10-21T12:24:37.283085+00:00",
   "amazon:10584982": "2026-10-22T08:22:30.348170+00:00",
   "amazon:10585094": "2026-10-21T17:31:00.261523+00:00",
   "amazon:10585185": "2026-10-21T17:31:00.261523+00:00",
@@ -1800,7 +1798,6 @@
   "greenhouse:stripe:8284965": "2026-10-23T18:38:08.636728+00:00",
   "greenhouse:stripe:8284968": "2026-10-22T18:25:48.993570+00:00",
   "greenhouse:stripe:8284970": "2026-10-22T13:59:22.497386+00:00",
-  "greenhouse:stripe:8284974": "2026-10-21T12:24:37.283085+00:00",
   "greenhouse:stripe:8284978": "2026-10-28T20:14:02.758006+00:00",
   "greenhouse:stripe:8284983": "2026-12-12T01:20:17.684006+00:00",
   "greenhouse:stripe:8286680": "2026-12-16T13:55:26.872653+00:00",
@@ -1825,6 +1822,7 @@
   "greenhouse:stripe:8299649": "2026-10-23T14:29:11.335999+00:00",
   "greenhouse:stripe:8299651": "2026-10-22T13:59:22.497386+00:00",
   "greenhouse:stripe:8301256": "2026-11-13T17:40:21.662888+00:00",
+  "greenhouse:stripe:8301264": "2026-12-20T14:43:57.055388+00:00",
   "greenhouse:stripe:8301379": "2026-12-20T02:20:43.507955+00:00",
   "greenhouse:stripe:8301646": "2026-10-21T17:31:00.261523+00:00",
   "greenhouse:stripe:8301936": "2026-11-03T21:51:14.802115+00:00",
@@ -2284,14 +2282,12 @@
   "workday:adobe:/job/Bucharest/Engineering-Manager---Observability_R173245": "2026-10-27T18:58:20.781501+00:00",
   "workday:adobe:/job/Bucharest/Financial-Accountant--Serbian-Speaker-_R173816": "2026-12-16T13:55:26.872653+00:00",
   "workday:adobe:/job/Bucharest/Platform-Engineer---Observability_R169504": "2026-10-22T02:58:05.674672+00:00",
-  "workday:adobe:/job/Bucharest/Principal-Product-Manager---Agentic-Governance--Marketing---Advertising_R173022": "2026-10-21T12:24:37.283085+00:00",
   "workday:adobe:/job/Bucharest/Product-Manager---Observability_R173454": "2026-11-05T17:20:27.629129+00:00",
   "workday:adobe:/job/Bucharest/Regional-Security-and-Safety-Manager-Eastern-EMEA_R173769": "2026-11-26T17:41:07.327483+00:00",
   "workday:adobe:/job/Bucharest/Senior-AI-Engineer--Agentic-Governance_R172298": "2026-12-16T13:55:26.872653+00:00",
   "workday:adobe:/job/Bucharest/Senior-Forward-Deployed-Engineer--Adobe-Experience-Platform_R172075": "2026-11-21T23:24:32.814691+00:00",
   "workday:adobe:/job/Bucharest/Senior-Forward-Deployed-Engineer_R171553": "2026-11-07T22:54:33.080505+00:00",
   "workday:adobe:/job/Bucharest/Senior-Product-Designer--AI-powered-Experiences--Adobe-Experience-Platform-_R173026-1": "2026-10-21T17:31:00.261523+00:00",
-  "workday:adobe:/job/Bucharest/Software-Engineer---Adobe-Experience-Platform--RTCDP-_R171550": "2026-10-21T12:24:37.283085+00:00",
   "workday:adobe:/job/Bucharest/Software-Engineer---Big-Data--Compute-Data-Distiller---Adobe-Experience-Platform_R172780": "2026-12-16T13:55:26.872653+00:00",
   "workday:adobe:/job/Bucharest/Sr-Full-Stack-Engineer---Adobe-Experience-Platform_R172252": "2026-11-16T11:33:13.579096+00:00",
   "workday:adobe:/job/Bucharest/Sr-Full-Stack-Engineer--Back-end---Agentic-Governance_R172297": "2026-12-16T13:55:26.872653+00:00",
@@ -3009,7 +3005,6 @@
   "workday:capitalone:/job/London-Eng/Senior-Audit-Manager--AML_R1007881": "2026-12-17T19:47:03.428844+00:00",
   "workday:capitalone:/job/London-Eng/Senior-Audit-Manager_R1007885": "2026-12-17T19:47:03.428844+00:00",
   "workday:capitalone:/job/London-Eng/Senior-Auditor--Global-Payment-Network-_R1004841": "2026-10-30T19:39:58.823792+00:00",
-  "workday:capitalone:/job/London-Eng/Senior-Auditor--Global-Payment-Network-_R248215": "2026-10-21T12:24:37.283085+00:00",
   "workday:capitalone:/job/London-Eng/Senior-Business-Analyst_R1000281": "2026-11-21T03:32:01.527462+00:00",
   "workday:capitalone:/job/London-Eng/Senior-Counsel---EMEA-Commercial-Contract-and-Product_R243849": "2026-12-05T09:00:08.527096+00:00",
   "workday:capitalone:/job/London-Eng/Senior-Director--Account-Executive-Operations_R1000004": "2026-11-04T01:50:34.868068+00:00",
@@ -5869,5 +5864,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-20T08:27:14.413482+00:00"
+ "updated": "2026-12-20T14:43:57.057397+00:00"
 }
