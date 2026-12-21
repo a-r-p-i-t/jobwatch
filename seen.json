@@ -2358,7 +2358,6 @@
   "workday:adobe:/job/New-York/XMLNAME-2027-Intern---Enterprise-Architecture-Analyst_R171856": "2026-11-11T03:08:00.103828+00:00",
   "workday:adobe:/job/New-York/XMLNAME-2027-Intern---Sales-Velocity-Analyst_R171869": "2026-11-14T16:09:44.625934+00:00",
   "workday:adobe:/job/New-York/XMLNAME-2027-Intern---Solutions-Consulting-Analyst_R171696": "2026-11-07T22:54:33.080505+00:00",
-  "workday:adobe:/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922": "2026-10-21T23:53:00.915444+00:00",
   "workday:adobe:/job/New-York/XMLNAME-2027-MBA-University-Graduate---ACS-Account-Executive_R173040": "2026-11-25T23:57:56.719262+00:00",
   "workday:adobe:/job/New-York/XMLNAME-2027-University-Graduate---Enterprise-Architecture-Analyst_R172327": "2026-11-16T21:13:47.572945+00:00",
   "workday:adobe:/job/Noida/Applied-Scientist-4_R171067": "2026-10-22T02:58:05.674672+00:00",
@@ -3125,6 +3124,7 @@
   "workday:capitalone:/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1": "2026-12-01T02:51:21.825799+00:00",
   "workday:capitalone:/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1": "2026-12-01T02:51:21.825799+00:00",
   "workday:capitalone:/job/McLean-VA/Data-Analysis-Manager---Analysis-Platform-Product_R999597-1": "2026-10-31T22:08:57.742850+00:00",
+  "workday:capitalone:/job/McLean-VA/Data-Analysis-Manager---Analytics---Transformation_R1003129-1": "2026-12-21T01:11:54.049569+00:00",
   "workday:capitalone:/job/McLean-VA/Data-Analysis-Manager---Analytics---Transformation_R248275-2": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/McLean-VA/Data-Analysis-Manager---Business-Card-and-Payments_R244972-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/McLean-VA/Data-Analysis-Manager---Office-of-the-Chief-Data-Officer--Central-Analytics-and-Reporting_R1001683-1": "2026-11-22T03:20:57.496804+00:00",
@@ -3938,6 +3938,7 @@
   "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Science_R1003329-1": "2026-12-08T13:40:12.407311+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Science_R243884-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Science_R243885-1": "2026-10-22T02:58:05.674672+00:00",
+  "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Scientist----Alternative-Data-Strategy_R1004239-1": "2026-12-21T01:11:54.049569+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Scientist----Consumer-Credit-Risk-Models-and-Data_R1005174-1": "2026-11-10T23:46:41.216463+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Scientist----Consumer-Credit-Risk-Models-and-Data_R247897-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/McLean-VA/Senior-Associate--Data-Scientist----Model-Risk-Office_R232998-1": "2026-10-22T02:58:05.674672+00:00",
@@ -4677,6 +4678,7 @@
   "workday:capitalone:/job/New-York-NY/Manager--Data-Science---AI-Foundations_R220752-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/New-York-NY/Manager--Data-Science---People-Tech_R1001927-1": "2026-11-23T16:11:50.492517+00:00",
   "workday:capitalone:/job/New-York-NY/Manager--Data-Science---US-Card-Customer-Management_R1001377-1": "2026-11-22T23:50:57.164295+00:00",
+  "workday:capitalone:/job/New-York-NY/Manager--Data-Scientist----Alternative-Data-Strategy_R1004236": "2026-12-21T01:11:54.049569+00:00",
   "workday:capitalone:/job/New-York-NY/Manager--Data-Scientist---Business-Cards---Payments_R240978-1": "2026-10-22T02:58:05.674672+00:00",
   "workday:capitalone:/job/New-York-NY/Manager--Data-Scientist---Business-Cards---Payments_R249379-1": "2026-11-05T17:20:27.629129+00:00",
   "workday:capitalone:/job/New-York-NY/Manager--Data-Scientist---Optimization_R1005140-1": "2026-11-04T21:55:55.879137+00:00",
@@ -5283,6 +5285,7 @@
   "workday:capitalone:/job/Richmond-VA/Hybrid---Senior-Accounting-Associate--Close---Consolidations_R1006895-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Richmond-VA/Integration-Engineer-3_R1006057-1": "2026-11-18T19:30:14.543015+00:00",
   "workday:capitalone:/job/Richmond-VA/Integration-Engineer-4_R1001082-1": "2026-11-21T03:32:01.527462+00:00",
+  "workday:capitalone:/job/Richmond-VA/Integration-Engineer-4_R1004224-1": "2026-12-21T01:11:54.049569+00:00",
   "workday:capitalone:/job/Richmond-VA/Integration-Engineer-4_R1006503-1": "2026-12-01T02:51:21.825799+00:00",
   "workday:capitalone:/job/Richmond-VA/Integration-Engineer-5--Google-Workspace-and-Microsoft-365-_R1007009-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Richmond-VA/MASE-Compliance---Compliance-Advisor-Principal-Associate_R1004718-1": "2026-11-02T18:52:18.119874+00:00",
@@ -5628,6 +5631,7 @@
   "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4---MLX--Agentic-AI--Gen-AI-platform-Services-_R1001181": "2026-11-18T11:28:11.210453+00:00",
   "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1001070-1": "2026-11-18T03:00:38.356452+00:00",
   "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1001112-1": "2026-11-18T11:28:11.210453+00:00",
+  "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4--AI-Foundations--VLM-Customization-_R1004261-1": "2026-12-21T01:11:54.049569+00:00",
   "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4--AI-Foundations-_R1001853-1": "2026-11-28T02:02:09.278261+00:00",
   "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4--AI-Foundations-_R1003657-1": "2026-12-14T09:36:46.963738+00:00",
   "workday:capitalone:/job/San-Jose-CA/AI-Engineer-4--AI-Platforms-_R1006109-1": "2026-11-18T19:30:14.543015+00:00",
@@ -5834,5 +5838,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-20T22:04:36.368030+00:00"
+ "updated": "2026-12-21T01:11:54.051226+00:00"
 }
