@@ -1055,6 +1055,7 @@
   "amazon:10637616": "2026-12-25T07:52:20.592858+00:00",
   "amazon:10637633": "2026-12-26T13:42:56.605986+00:00",
   "amazon:10637634": "2026-12-26T13:42:56.605986+00:00",
+  "amazon:10637640": "2026-12-26T18:27:52.671788+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4694487005": "2026-11-09T21:08:25.992892+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4694507005": "2026-12-22T11:25:48.140523+00:00",
   "greenhouse:razorpaysoftwareprivatelimited:4715389005": "2026-11-26T07:06:16.274801+00:00",
@@ -1527,6 +1528,7 @@
   "greenhouse:stripe:8211151": "2026-11-18T03:00:38.356452+00:00",
   "greenhouse:stripe:8211180": "2026-11-17T03:57:12.997539+00:00",
   "greenhouse:stripe:8212314": "2026-11-22T03:20:57.496804+00:00",
+  "greenhouse:stripe:8212319": "2026-12-26T18:27:52.671788+00:00",
   "greenhouse:stripe:8212325": "2026-11-17T12:47:48.357238+00:00",
   "greenhouse:stripe:8212508": "2026-11-17T12:47:48.357238+00:00",
   "greenhouse:stripe:8212517": "2026-11-17T12:47:48.357238+00:00",
@@ -1555,6 +1557,7 @@
   "greenhouse:stripe:8224915": "2026-11-28T10:16:16.266828+00:00",
   "greenhouse:stripe:8225567": "2026-12-06T21:31:44.811846+00:00",
   "greenhouse:stripe:8226261": "2026-11-22T23:50:57.164295+00:00",
+  "greenhouse:stripe:8226890": "2026-12-26T18:27:52.671788+00:00",
   "greenhouse:stripe:8226893": "2026-11-23T05:20:12.200843+00:00",
   "greenhouse:stripe:8227563": "2026-11-25T05:24:06.151548+00:00",
   "greenhouse:stripe:8227570": "2026-11-28T23:44:42.634074+00:00",
@@ -2575,9 +2578,11 @@
   "workday:capitalone:/job/Bangalore-In/Principal-Associate--L-D_R999830": "2026-11-06T17:32:26.132110+00:00",
   "workday:capitalone:/job/Bangalore-In/Principal-Associate--Risk-Management_R1001986": "2026-12-08T13:40:12.407311+00:00",
   "workday:capitalone:/job/Bangalore-In/Senior-Associate--Accounting_R247704": "2026-11-04T08:09:54.908805+00:00",
+  "workday:capitalone:/job/Bangalore-In/Senior-Associate--Data-Science_R1004461-1": "2026-12-26T18:27:52.671788+00:00",
   "workday:capitalone:/job/Bangalore-In/Senior-Director---AI-Engineering_R1004318": "2026-12-09T11:42:12.987123+00:00",
   "workday:capitalone:/job/Bangalore-In/Senior-Director---Software-Engineering_R1004319-1": "2026-10-28T15:03:53.822072+00:00",
   "workday:capitalone:/job/Bangalore-In/Senior-Director--Project-Management_R1006161": "2026-11-20T07:45:52.764570+00:00",
+  "workday:capitalone:/job/Bangalore-In/Senior-Manager--AI-Engineer_R1004302-1": "2026-12-26T18:27:52.671788+00:00",
   "workday:capitalone:/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893": "2026-12-05T09:00:08.527096+00:00",
   "workday:capitalone:/job/Bangalore-In/Senior-Manager--Product-Management_R1007054-2": "2026-12-09T11:42:12.987123+00:00",
   "workday:capitalone:/job/Bastrop-LA/Full-Time-Branch-Ambassador---Bastrop_R1001480-1": "2026-11-22T03:20:57.496804+00:00",
@@ -5281,6 +5286,7 @@
   "workday:capitalone:/job/Toronto-ON/Manager--Credit-Bureau-Reporting---Disputes_R1005706": "2026-11-16T21:13:47.572945+00:00",
   "workday:capitalone:/job/Toronto-ON/Manager--Performance-Marketing---Paid-Search---Display_R1004977": "2026-11-05T17:20:27.629129+00:00",
   "workday:capitalone:/job/Toronto-ON/Manager--Privacy-Compliance_R1000538-1": "2026-11-11T03:08:00.103828+00:00",
+  "workday:capitalone:/job/Toronto-ON/Manager--Relationship-Management---Discover-Payment-Network_R999270-1": "2026-12-26T18:27:52.671788+00:00",
   "workday:capitalone:/job/Toronto-ON/Manager--Strategic-Risk-Advisory_R1007288-1": "2026-12-10T16:00:24.209523+00:00",
   "workday:capitalone:/job/Toronto-ON/Manager--Strategy-Analyst_R999793-2": "2026-11-03T08:16:09.364460+00:00",
   "workday:capitalone:/job/Toronto-ON/Manager--Talent-Acquisition_R248906-1": "2026-10-31T22:08:57.742850+00:00",
@@ -5365,5 +5371,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-26T13:42:58.737977+00:00"
+ "updated": "2026-12-26T18:27:54.434033+00:00"
 }
