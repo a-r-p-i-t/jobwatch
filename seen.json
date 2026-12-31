@@ -965,6 +965,7 @@
   "amazon:10636525": "2026-12-23T16:59:35.952183+00:00",
   "amazon:10636666": "2026-12-23T16:59:35.952183+00:00",
   "amazon:10636714": "2026-12-24T08:56:52.865753+00:00",
+  "amazon:10636719": "2026-12-31T16:43:33.706018+00:00",
   "amazon:10636744": "2026-12-23T21:51:51.559066+00:00",
   "amazon:10636916": "2026-12-23T21:51:51.559066+00:00",
   "amazon:10637091": "2026-12-24T08:56:52.865753+00:00",
@@ -1169,6 +1170,7 @@
   "greenhouse:stripe:7544547": "2026-12-21T16:58:42.793778+00:00",
   "greenhouse:stripe:7553098": "2026-12-21T16:58:42.793778+00:00",
   "greenhouse:stripe:7576967": "2026-12-21T16:58:42.793778+00:00",
+  "greenhouse:stripe:7584016": "2026-12-31T16:43:33.706018+00:00",
   "greenhouse:stripe:7586413": "2026-11-04T01:50:34.868068+00:00",
   "greenhouse:stripe:7600792": "2026-12-01T02:51:21.825799+00:00",
   "greenhouse:stripe:7634113": "2026-12-21T16:58:42.793778+00:00",
@@ -1311,6 +1313,7 @@
   "greenhouse:stripe:8141829": "2026-12-26T00:39:51.137502+00:00",
   "greenhouse:stripe:8142304": "2026-12-23T03:09:11.623374+00:00",
   "greenhouse:stripe:8142764": "2026-12-21T16:58:42.793778+00:00",
+  "greenhouse:stripe:8142770": "2026-12-31T16:43:33.706018+00:00",
   "greenhouse:stripe:8143563": "2026-12-21T16:58:42.793778+00:00",
   "greenhouse:stripe:8144172": "2026-12-12T01:20:17.684006+00:00",
   "greenhouse:stripe:8144185": "2026-12-23T09:52:41.545058+00:00",
@@ -4914,6 +4917,7 @@
   "workday:capitalone:/job/Riverwoods-IL/Principal-Financial-Analyst--International-Markets-Team_R248192-1": "2026-12-21T16:58:42.793778+00:00",
   "workday:capitalone:/job/Riverwoods-IL/Principal-Relationship-Management-and-Business-Development-Manager--Remote-Eligible-_R1005387-1": "2026-11-07T02:08:33.924245+00:00",
   "workday:capitalone:/job/Riverwoods-IL/R1000631-Senior-Manager--Data-Science---AI-Foundations--Open-_R1000648-1": "2026-11-14T02:53:08.266969+00:00",
+  "workday:capitalone:/job/Riverwoods-IL/R247170-Principal-Data-Analyst---BIN-IIN-Management--Open-_R999696-1": "2026-12-31T16:43:33.706018+00:00",
   "workday:capitalone:/job/Riverwoods-IL/Salesforce-Engineer-4--Partner-Experience-Technology--Global-Payment-Network-_R1007197-1": "2026-12-12T01:20:17.684006+00:00",
   "workday:capitalone:/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1": "2026-12-05T09:00:08.527096+00:00",
   "workday:capitalone:/job/Riverwoods-IL/Security-Engineer-4--Palo-Alto-_R1002709-1": "2026-12-01T20:18:54.998642+00:00",
@@ -5162,5 +5166,5 @@
   "workday:capitalone:/job/Wilmington-DE/Senior-Manager--Full-stack-Engineer_R1006825-1": "2026-12-08T02:32:33.134904+00:00",
   "workday:capitalone:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": "2026-11-20T16:25:23.941866+00:00"
  },
- "updated": "2026-12-31T08:36:24.175427+00:00"
+ "updated": "2026-12-31T16:43:35.340196+00:00"
 }
